@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Glucose Predictor</title>
+</head>
+<body>
+
+<h2>Select Your Meal</h2>
+
+{% if error %}
+<p style="color:red;"><b>{{ error }}</b></p>
+{% endif %}
+
+<form method="POST">
+
+    <!-- ============================= -->
+    <!-- BASIC INPUTS -->
+    <!-- ============================= -->
+
+    Current Glucose (mg/dL):
+    <input type="number" name="current" required><br><br>
+
+    Height (cm):
+    <input type="number" name="height" required><br><br>
+
+    Weight (kg):
+    <input type="number" name="weight" required><br><br>
+
+    <!-- ============================= -->
+    <!-- FOOD SELECTION -->
+    <!-- ============================= -->
+
+    Food:
+    <select name="food" required>
+
+        <!-- Rice -->
+        <option value="Rice (White)">Rice (White)</option>
+        <option value="Brown Rice">Brown Rice</option>
+        <option value="Jeera Rice">Jeera Rice</option>
+        <option value="Lemon Rice">Lemon Rice</option>
+        <option value="Curd Rice">Curd Rice</option>
+        <option value="Pulihora">Pulihora</option>
+        <option value="Veg Biryani">Veg Biryani</option>
+        <option value="Chicken Biryani">Chicken Biryani</option>
+
+        <!-- Rotis -->
+        <option value="Chapati">Chapati</option>
+        <option value="Phulka">Phulka</option>
+        <option value="Paratha">Paratha</option>
+        <option value="Aloo Paratha">Aloo Paratha</option>
+        <option value="Naan">Naan</option>
+        <option value="Poori">Poori</option>
+
+        <!-- Dal -->
+        <option value="Dal (Toor)">Dal (Toor)</option>
+        <option value="Dal (Moong)">Dal (Moong)</option>
+        <option value="Dal (Masoor)">Dal (Masoor)</option>
+        <option value="Rajma">Rajma</option>
+        <option value="Chole">Chole</option>
+        <option value="Sambar">Sambar</option>
+
+        <!-- Curries -->
+        <option value="Mixed Veg Curry">Mixed Veg Curry</option>
+        <option value="Aloo Curry">Aloo Curry</option>
+        <option value="Bhindi Fry">Bhindi Fry</option>
+        <option value="Paneer Curry">Paneer Curry</option>
+        <option value="Chicken Curry">Chicken Curry</option>
+        <option value="Chicken Fry">Chicken Fry</option>
+        <option value="Fish Curry">Fish Curry</option>
+        <option value="Egg Curry">Egg Curry</option>
+
+        <!-- Breakfast -->
+        <option value="Idli">Idli</option>
+        <option value="Dosa">Dosa</option>
+        <option value="Masala Dosa">Masala Dosa</option>
+        <option value="Upma">Upma</option>
+        <option value="Uttapam">Uttapam</option>
+        <option value="Pesarattu">Pesarattu</option>
+
+        <!-- Dairy -->
+        <option value="Milk (Toned)">Milk (Toned)</option>
+        <option value="Curd">Curd</option>
+        <option value="Buttermilk">Buttermilk</option>
+
+        <!-- Fruits -->
+        <option value="Banana">Banana</option>
+        <option value="Apple">Apple</option>
+        <option value="Mango">Mango</option>
+        <option value="Orange">Orange</option>
+        <option value="Papaya">Papaya</option>
+
+    </select>
+    <br><br>
+
+    <!-- ============================= -->
+    <!-- PORTION -->
+    <!-- ============================= -->
+
+    Portion:
+    <select name="portion" required>
+        <option value="Small bowl">Small bowl</option>
+        <option value="Medium bowl">Medium bowl</option>
+        <option value="Large bowl">Large bowl</option>
+
+        <option value="1 piece">1 piece</option>
+        <option value="2 pieces">2 pieces</option>
+
+        <option value="1 bowl">1 bowl</option>
+        <option value="1 katori">1 katori</option>
+
+        <option value="1 cup">1 cup</option>
+        <option value="1 medium">1 medium</option>
+    </select>
+
+    <p style="font-size:12px;color:gray;">
+        ⚠ Portion availability depends on selected food
+    </p>
+
+    <!-- ============================= -->
+    <!-- EXERCISE -->
+    <!-- ============================= -->
+
+    Exercise Timing:
+<select name="exercise" required>
+    <option value="None">No Exercise</option>
+    <option value="Before">Light Exercise Before Meal</option>
+    <option value="After">Light Exercise After Meal</option>
+</select>
+<br><br>
+
+Pregnancy:
+<select name="pregnancy" required>
+    <option value="No">No</option>
+    <option value="Yes">Yes</option>
+</select>
+<br><br>
+
+    <!-- ============================= -->
+    <!-- INSULIN PARAMETERS -->
+    <!-- ============================= -->
+
+    ICR (Insulin-to-Carb Ratio):
+    <input type="number" name="icr" value="12" required><br><br>
+
+    ISF (Insulin Sensitivity Factor):
+    <input type="number" name="isf" value="50" required><br><br>
+
+    Target Glucose (mg/dL):
+    <input type="number" name="target" value="120" required><br><br>
+
+    <!-- ============================= -->
+    <!-- SUBMIT -->
+    <!-- ============================= -->
+
+    <button type="submit">Predict</button>
+
+</form>
+
+<p style="font-size:12px;color:gray;margin-top:20px;">
+    ⚕ This system provides decision support and does not replace medical advice.
+</p>
+
+</body>
+</html>

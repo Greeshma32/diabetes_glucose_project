@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+</head>
+<body>
+
+<h2>Meal Analysis</h2>
+
+<!-- ============================= -->
+<!-- MEAL DETAILS -->
+<!-- ============================= -->
+
+<p><b>Food:</b> {{ food }} ({{ portion }})</p>
+
+<!-- ============================= -->
+<!-- PHYSIOLOGICAL FACTORS -->
+<!-- ============================= -->
+
+<p><b>Body Type (BMI-based):</b> {{ body_type }}</p>
+<p><b>Planned Exercise:</b> {{ exercise }}</p>
+
+<!-- ============================= -->
+<!-- INSULIN -->
+<!-- ============================= -->
+
+<p><b>Suggested Insulin Dose:</b> {{ insulin }} units</p>
+
+<p style="font-size:12px;color:gray;">
+The insulin dose is adjusted based on BMI-derived body type and planned exercise.
+</p>
+
+<!-- ============================= -->
+<!-- GLUCOSE PREDICTION -->
+<!-- ============================= -->
+
+<h3>Predicted Glucose Levels</h3>
+
+<p>30 minutes: {{ glucose["30_min"] }} mg/dL</p>
+<p>60 minutes: {{ glucose["60_min"] }} mg/dL</p>
+<p>120 minutes: {{ glucose["120_min"] }} mg/dL</p>
+
+<!-- ============================= -->
+<!-- SAFETY MESSAGES -->
+<!-- ============================= -->
+
+{% if glucose["60_min"] > 180 %}
+<p style="color:red;">
+⚠️ High glucose predicted at 60 minutes. Consider reducing carbohydrate portion or adding light exercise.
+</p>
+{% elif glucose["120_min"] < 70 %}
+<p style="color:orange;">
+⚠️ Risk of low glucose at 120 minutes. Monitor glucose and avoid excess insulin.
+</p>
+{% else %}
+<p style="color:green;">
+✅ Predicted glucose levels are within a safe range.
+</p>
+{% endif %}
+
+<br>
+
+<a href="/">Go Back</a>
+
+<p style="font-size:12px;color:gray;margin-top:20px;">
+⚕ This system provides decision support only and does not replace medical advice.
+</p>
+
+</body>
+</html>

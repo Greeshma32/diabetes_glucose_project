@@ -1,0 +1,72 @@
+food_name,portion,carbs_g,protein_g,fat_g
+Rice (White),Small bowl,40.2,4.0,0.7
+Rice (White),Medium bowl,60.0,6.0,1.0
+Rice (White),Large bowl,90.0,9.0,1.5
+Brown Rice,Small bowl,33.5,4.0,1.3
+Brown Rice,Medium bowl,50.0,6.0,2.0
+Brown Rice,Large bowl,75.0,9.0,3.0
+Jeera Rice,Small bowl,43.6,4.0,2.7
+Jeera Rice,Medium bowl,65.0,6.0,4.0
+Jeera Rice,Large bowl,97.5,9.0,6.0
+Lemon Rice,Small bowl,40.2,4.0,4.0
+Lemon Rice,Medium bowl,60.0,6.0,6.0
+Lemon Rice,Large bowl,90.0,9.0,9.0
+Curd Rice,Small bowl,36.9,5.4,3.4
+Curd Rice,Medium bowl,55.0,8.0,5.0
+Curd Rice,Large bowl,82.5,12.0,7.5
+Pulihora,Small bowl,41.5,4.0,4.7
+Pulihora,Medium bowl,62.0,6.0,7.0
+Pulihora,Large bowl,93.0,9.0,10.5
+Veg Biryani,Small bowl,46.9,6.0,6.7
+Veg Biryani,Medium bowl,70.0,9.0,10.0
+Veg Biryani,Large bowl,105.0,13.5,15.0
+Chicken Biryani,Small bowl,43.6,13.4,10.1
+Chicken Biryani,Medium bowl,65.0,20.0,15.0
+Chicken Biryani,Large bowl,97.5,30.0,22.5
+Chapati,1 piece,18.0,3.0,1.0
+Chapati,2 pieces,36.0,6.0,2.0
+Phulka,1 piece,15.0,3.0,0.5
+Phulka,2 pieces,30.0,6.0,1.0
+Paratha,1 piece,30.0,5.0,8.0
+Paratha,2 pieces,60.0,10.0,16.0
+Aloo Paratha,1 piece,35.0,6.0,10.0
+Aloo Paratha,2 pieces,70.0,12.0,20.0
+Naan,1 piece,40.0,7.0,9.0
+Naan,2 pieces,80.0,14.0,18.0
+Poori,1 piece,20.0,3.0,7.0
+Poori,2 pieces,40.0,6.0,14.0
+Dal (Toor),1 katori,15.0,6.0,2.0
+Dal (Moong),1 katori,12.0,7.0,1.0
+Dal (Masoor),1 katori,14.0,8.0,1.0
+Rajma,1 katori,22.0,9.0,1.0
+Chole,1 katori,25.0,10.0,3.0
+Sambar,1 katori,15.0,5.0,3.0
+Mixed Veg Curry,1 bowl,12.0,3.0,5.0
+Aloo Curry,1 bowl,20.0,3.0,6.0
+Bhindi Fry,1 bowl,10.0,2.0,7.0
+Cabbage Sabzi,1 bowl,8.0,2.0,4.0
+Paneer Curry,1 bowl,10.0,12.0,15.0
+Chicken Curry,1 bowl,5.0,18.0,10.0
+Chicken Fry,1 bowl,4.0,20.0,15.0
+Fish Curry,1 bowl,3.0,20.0,8.0
+Egg Curry,1 bowl,4.0,12.0,10.0
+Idli,1 piece,15.0,3.0,0.5
+Idli,2 pieces,30.0,6.0,1.0
+Dosa,1 piece,30.0,4.0,6.0
+Dosa,2 pieces,60.0,8.0,12.0
+Masala Dosa,1 piece,45.0,6.0,10.0
+Masala Dosa,2 pieces,90.0,12.0,20.0
+Upma,1 piece,30.0,5.0,6.0
+Upma,2 pieces,60.0,10.0,12.0
+Uttapam,1 piece,35.0,6.0,7.0
+Uttapam,2 pieces,70.0,12.0,14.0
+Pesarattu,1 piece,28.0,8.0,5.0
+Pesarattu,2 pieces,56.0,16.0,10.0
+Milk (Toned),1 cup,12.0,8.0,5.0
+Curd,1 cup,10.0,6.0,4.0
+Buttermilk,1 cup,5.0,2.0,1.0
+Banana,1 medium,27.0,1.0,0.0
+Apple,1 medium,25.0,0.5,0.0
+Mango,1 medium,25.0,1.0,0.0
+Orange,1 medium,15.0,1.0,0.0
+Papaya,1 medium,15.0,1.0,0.0
